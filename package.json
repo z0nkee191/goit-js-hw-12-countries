@@ -1,0 +1,25 @@
+{
+  "name": "goit-js-hw-12-countries",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Country search app built with Parcel and the Rest Countries API",
+  "homepage": "https://your-username.github.io/goit-js-hw-12-countries/",
+  "scripts": {
+    "start": "parcel src/index.html --open --no-cache",
+    "build": "parcel build src/index.html --public-url /goit-js-hw-12-countries/ --no-cache",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "@pnotify/core": "^5.2.0",
+    "@pnotify/mobile": "^5.2.0",
+    "lodash.debounce": "^4.0.8"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.4"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  }
+}
